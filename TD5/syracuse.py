@@ -79,3 +79,7 @@ max_tV = max(tV)
 max_n = tV.index(max_tV) +1
 print(max_tV, max_n )
 
+#Ecrire code de altutude maximale de n 
+
+
+
